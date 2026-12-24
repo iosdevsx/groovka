@@ -4,10 +4,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
 const compact = window.matchMedia('(max-width: 760px)')
 
 // Both galleries use the same horizontal gesture. Vertical movement belongs to the page.
-function connectSlider(surface, controls, change) {
-  controls.hidden = false
-  controls.querySelector('.prev').onclick = () => change(-1)
-  controls.querySelector('.next').onclick = () => change(1)
+function connectSwipe(surface, change) {
   let origin
   let swiped = false
   surface.addEventListener('pointerdown', event => {
@@ -35,19 +32,17 @@ function connectSlider(surface, controls, change) {
 function recordSleeves() {
   const collection = document.querySelector('.collection')
   const record = collection.querySelector('.record')
-  const dots = [...collection.querySelectorAll('.dots button')]
   const label = collection.querySelector('.sticker')
   const sleeve = collection.querySelector('.sleeve')
+  const coverCount = sleeve.querySelectorAll('img').length
   const vinyl = collection.querySelector('.vinyl')
   const number = collection.querySelector('.press span')
   let index = 0
 
   function turn(step) {
-    if (!step) return
-    index = (index + step + dots.length) % dots.length
+    index = (index + step + coverCount) % coverCount
     collection.dataset.cover = index
     number.textContent = index + 1
-    dots.forEach((dot, i) => dot.setAttribute('aria-pressed', String(i === index)))
     if (reducedMotion.matches) return
     const ease = 'cubic-bezier(.15,.7,.25,1)'
     vinyl.animate([
@@ -61,8 +56,7 @@ function recordSleeves() {
     label.animate([{transform: 'rotate(' + Math.sign(step) * -270 + 'deg)'}, {transform: 'rotate(0)'}],
       {duration: 1550, easing: ease})
   }
-  dots.forEach((dot, i) => dot.onclick = () => turn(i - index))
-  connectSlider(record, collection.querySelector('.change-cover'), turn)
+  connectSwipe(record, turn)
   record.disabled = false
   record.onclick = () => turn(1)
 }
@@ -122,7 +116,10 @@ function screenshots() {
       }
     }
   })
-  connectSlider(tour.querySelector('.screen-stage'), controls, delta => select(index + delta))
+  controls.hidden = false
+  controls.querySelector('.prev').onclick = () => select(index - 1)
+  controls.querySelector('.next').onclick = () => select(index + 1)
+  connectSwipe(tour.querySelector('.screen-stage'), delta => select(index + delta))
   compact.addEventListener('change', adapt)
   adapt()
   tour.classList.add('ready')
