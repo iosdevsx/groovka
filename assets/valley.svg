@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="sky" x2="0" y2=".64">
+      <stop stop-color="#104c56"/><stop offset=".55" stop-color="#59b5a3"/><stop offset="1" stop-color="#ffe8ac"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset="1" stop-color="#ffac59"/>
+    </linearGradient>
+    <path id="line" d="M-25 210Q32 92 126 222T313 304T473 222T642 235"/>
+    <g id="lines" fill="none" stroke="#ffeeba" stroke-width="2.25">
+      <use href="#line"/><use href="#line" y="12"/><use href="#line" y="24"/><use href="#line" y="36"/><use href="#line" y="48"/>
+    </g>
+    <g id="bird"><path d="M-22-7Q-8-7 0 1Q7-6 20-6Q5-1 0 8Q-4 0-22-7" fill="#103f46"/></g>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <circle cx="359" cy="214" r="118" fill="url(#sun)"/>
+  <g opacity=".8" fill="none" stroke="#fff4ba" stroke-width="2">
+    <circle cx="359" cy="214" r="128"/><circle cx="359" cy="214" r="137"/>
+    <circle cx="359" cy="214" r="146"/><circle cx="359" cy="214" r="155"/>
+  </g>
+  <use href="#bird" transform="translate(165 146) rotate(-18) scale(1.1)"/>
+  <use href="#bird" transform="translate(205 106) rotate(5) scale(.66)"/>
+  <use href="#bird" transform="translate(245 124) rotate(-11) scale(.46)"/>
+  <path fill="#559f78" d="M0 224C92 132 211 412 398 282Q538 174 600 238V600H0Z"/>
+  <path fill="#277b69" d="M0 201C118 223 160 403 359 323Q541 178 600 256V600H0Z"/>
+  <path fill="#14615b" d="M0 191C120 110 241 496 464 295Q566 212 600 235V600H0Z"/>
+  <g opacity=".46" transform="translate(0 26) rotate(5 300 300)">
+    <use href="#lines"/><use href="#lines" y="60"/><use href="#lines" y="120"/><use href="#lines" y="180"/>
+  </g>
+  <path fill="#103d45" d="M0 228C158 320 157 504 365 359C487 284 519 328 600 279V600H0Z"/>
+  <g opacity=".7" transform="translate(580 549) rotate(166) scale(1.1 .67)">
+    <use href="#lines"/><use href="#lines" y="-60"/><use href="#lines" y="-120"/>
+  </g>
+  <path fill="#062632" d="M0 336C159 329 196 550 426 426Q491 387 600 393V600H0Z"/>
+  <path fill="#061420" d="M0 413C202 451 254 594 450 472Q569 411 600 420V600H0Z"/>
+</svg>

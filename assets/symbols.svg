@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="brand" viewBox="0 0 90 90">
+    <g transform="rotate(-35 45 45)" fill="none" stroke="currentColor" stroke-width="6.3">
+      <ellipse cx="45" cy="29" rx="36" ry="16"/>
+      <ellipse cx="45" cy="45" rx="36" ry="16"/>
+      <ellipse cx="45" cy="61" rx="36" ry="16"/>
+    </g>
+  </symbol>
+  <symbol id="globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/>
+  </symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 21V5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5Z"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M2 13v-2m4 6V7m4-4v18m4-6V9m4-3v12m4-7v2"/></symbol>
+  <symbol id="lyrics" viewBox="0 0 24 24"><path d="M8 18H6a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-5l-5 4ZM7 9h10M7 13h6"/></symbol>
+  <symbol id="stats" viewBox="0 0 24 24"><path d="M4 20v-6m5 6V8m6 12V3m5 17V10" stroke-width="3.1"/></symbol>
+  <symbol id="library" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="7" height="7" rx="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.7"/>
+    <rect x="3" y="14" width="7" height="7" rx="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.7"/>
+  </symbol>
+  <symbol id="wifi" viewBox="0 0 24 24"><path d="M2 8q10-8 20 0M5.5 12q6.5-5.3 13 0M9 16q3-2.6 6 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></symbol>
+  <symbol id="drive" viewBox="0 0 24 24">
+    <rect x="2" y="12" width="20" height="8" rx="2.5"/><path d="M2 14 5 6q.5-2 2.5-2h9q2 0 2.5 2l3 8M6 16h.1M10 16h.1"/>
+  </symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M10 19.1h4"/></symbol>
+</svg>

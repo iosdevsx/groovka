@@ -1,51 +1,149 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Groovka — своя музыка на iPhone</title>
-<meta name="description" content="Плеер для iPhone, который играет ваши файлы. Слушайте FLAC, ALAC и MP3 без интернета и подписки.">
-<meta name="theme-color" content="#ff8755">
-<meta name="referrer" content="no-referrer">
-<meta property="og:title" content="Groovka — своя музыка на iPhone">
-<meta property="og:description" content="Плеер для iPhone, который играет ваши файлы. Слушайте FLAC, ALAC и MP3 без интернета и подписки.">
-<meta property="og:image" content="https://iosdevsx.github.io/groovka/assets/Player.webp">
-<link rel="canonical" href="https://iosdevsx.github.io/groovka/">
-<link rel="alternate" hreflang="ru" href="https://iosdevsx.github.io/groovka/">
-<link rel="alternate" hreflang="en" href="https://iosdevsx.github.io/groovka/en/">
-<link rel="icon" href="./assets/groovka.svg">
-<link rel="preload" href="./assets/Onest.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="./assets/site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groovka — локальный музыкальный плеер для iPhone</title>
+  <meta name="description" content="Слушайте FLAC, ALAC и MP3 на iPhone без подписки. Своя волна из ваших треков, десятиполосный эквалайзер, тексты песен и загрузка с NAS.">
+  <meta name="theme-color" content="#0c0b10">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Groovka — локальный музыкальный плеер для iPhone">
+  <meta property="og:description" content="Слушайте FLAC, ALAC и MP3 на iPhone без подписки. Своя волна из ваших треков, десятиполосный эквалайзер, тексты песен и загрузка с NAS.">
+  <meta property="og:image" content="https://iosdevsx.github.io/groovka/assets/Player.webp">
+  <link rel="canonical" href="https://iosdevsx.github.io/groovka/">
+  <link rel="alternate" hreflang="ru" href="https://iosdevsx.github.io/groovka/">
+  <link rel="alternate" hreflang="en" href="https://iosdevsx.github.io/groovka/en/">
+  <link rel="icon" href="./assets/groovka.svg">
+  <link rel="preload" href="./assets/Onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/site.css?v=2">
+  <link rel="stylesheet" href="./assets/player.css">
+  <script src="./assets/player.js" defer></script>
 </head>
-<body><div class="cover"><header class="top wrap"><a class="brand" href="./" aria-label="Groovka"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6.3" viewBox="0 0 90 90"><g transform="rotate(-35 45 45)"><ellipse cx="45" cy="29" rx="36" ry="16"/><ellipse cx="45" cy="45" rx="36" ry="16"/><ellipse cx="45" cy="61" rx="36" ry="16"/></g></svg>Groovka</a><nav aria-label="Навигация">
-    <a class="jump" href="./#tour">Возможности</a>
-    <a href="./support/">Поддержка</a>
-    <a class="lang" href="./en/" lang="en" aria-label="English"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg>EN</a></nav></header>
-<section class="hero wrap" aria-labelledby="title">
- <div class="hero-copy"><h1 id="title">Вся музыка<br>с собой.</h1>
- <p>Плеер для iPhone, который играет ваши файлы. Слушайте FLAC, ALAC и MP3 без интернета и подписки.</p>
- <a href="#tour" class="action">Как это работает<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
- <div class="spec">Скоро в App Store<i></i>iOS 26+</div></div>
- <div class="waveart"><svg viewBox="0 0 1000 1000" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><circle cx="402.0" cy="524.0" r="32"/><circle cx="407.4" cy="522.4" r="48"/><circle cx="412.8" cy="520.8" r="64"/><circle cx="418.2" cy="519.2" r="80"/><circle cx="423.6" cy="517.6" r="96"/><circle cx="429.0" cy="516.0" r="112"/><circle cx="434.4" cy="514.4" r="128"/><circle cx="439.8" cy="512.8" r="144"/><circle cx="445.2" cy="511.2" r="160"/><circle cx="450.6" cy="509.6" r="176"/><circle cx="456.0" cy="508.0" r="192"/><circle cx="461.4" cy="506.4" r="208"/><circle cx="466.8" cy="504.8" r="224"/><circle cx="472.2" cy="503.2" r="240"/><circle cx="477.6" cy="501.6" r="256"/><circle cx="483.0" cy="500.0" r="272"/><circle cx="488.4" cy="498.4" r="288"/><circle cx="493.8" cy="496.8" r="304"/><circle cx="499.2" cy="495.2" r="320"/><circle cx="504.6" cy="493.6" r="336"/><circle cx="510.0" cy="492.0" r="352"/><circle cx="515.4" cy="490.4" r="368"/><circle cx="520.8" cy="488.8" r="384"/><circle cx="526.2" cy="487.2" r="400"/><circle cx="531.6" cy="485.6" r="416"/><circle cx="537.0" cy="484.0" r="432"/><circle cx="542.4" cy="482.4" r="448"/><circle cx="547.8" cy="480.8" r="464"/><circle cx="553.2" cy="479.2" r="480"/><circle cx="558.6" cy="477.6" r="496"/><circle cx="564.0" cy="476.0" r="512"/></svg></div>
- <figure class="device"><img fetchpriority="high" width="828" height="1800" src="./assets/Player.webp" alt="Плеер Groovka с обложкой альбома «Тихая геометрия»"></figure>
- </section></div>
- <main><section id="tour" class="tour wrap"><div class="tour-grid">
- <div class="display"><svg viewBox="0 0 900 600" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><ellipse cx="450" cy="192" rx="444" ry="139"/><ellipse cx="450" cy="204" rx="444" ry="139"/><ellipse cx="450" cy="216" rx="444" ry="139"/><ellipse cx="450" cy="228" rx="444" ry="139"/><ellipse cx="450" cy="240" rx="444" ry="139"/><ellipse cx="450" cy="252" rx="444" ry="139"/><ellipse cx="450" cy="264" rx="444" ry="139"/><ellipse cx="450" cy="276" rx="444" ry="139"/><ellipse cx="450" cy="288" rx="444" ry="139"/><ellipse cx="450" cy="300" rx="444" ry="139"/><ellipse cx="450" cy="312" rx="444" ry="139"/><ellipse cx="450" cy="324" rx="444" ry="139"/><ellipse cx="450" cy="336" rx="444" ry="139"/><ellipse cx="450" cy="348" rx="444" ry="139"/><ellipse cx="450" cy="360" rx="444" ry="139"/><ellipse cx="450" cy="372" rx="444" ry="139"/><ellipse cx="450" cy="384" rx="444" ry="139"/><ellipse cx="450" cy="396" rx="444" ry="139"/><ellipse cx="450" cy="408" rx="444" ry="139"/></svg><figure class="device"><img id="screen" loading="lazy" width="828" height="1800" src="./assets/Overview.webp" alt="Обзор с персональными подборками и популярными треками"></figure></div>
- <div><h2>Слушайте по-своему</h2><ul><li><h3><button type="button" aria-controls="detail0" aria-expanded="true" data-color="#bfaef5" data-source="./assets/Overview.webp" data-alt="Обзор с персональными подборками и популярными треками">Своя волна</button></h3>
-    <p id="detail0">Выберите настроение и включите музыку из своей коллекции. Groovka учитывает, что вы слушаете и какие песни пропускаете. Подборка меняется по ходу прослушивания.</p></li>
-<li><h3><button type="button" aria-controls="detail1" aria-expanded="false" data-color="#ffbd6d" data-source="./assets/Albums.webp" data-alt="Альбомы в медиатеке">Альбомы и папки</button></h3>
-    <p id="detail1" hidden>Перенесите папку целиком через «Файлы» или отправьте её из браузера по Wi-Fi. Порядок папок сохранится. Откройте альбом по обложке или найдите запись по знакомому пути.</p></li>
-<li><h3><button type="button" aria-controls="detail2" aria-expanded="false" data-color="#eaa0b1" data-source="./assets/Lyrics.webp" data-alt="Подсветка текущей строки песни">Текст в такт</button></h3>
-    <p id="detail2" hidden>Добавьте рядом с песней файл LRC с таким же именем. Плеер подсветит текущую строку. Коснитесь любого куплета, чтобы послушать его ещё раз.</p></li>
-<li><h3><button type="button" aria-controls="detail3" aria-expanded="false" data-color="#a7d6b3" data-source="./assets/Statistics.webp" data-alt="Статистика прослушиваний за неделю">История прослушиваний</button></h3>
-    <p id="detail3" hidden>Посмотрите, с какого трека начался понедельник и какой альбом вы чаще всего включали за месяц. История хранится на iPhone. Её можно очистить или отключить.</p></li>
-</ul></div></div></section>
- <section class="help-zone"><div class="wrap help"><div><h2>С чего начать?</h2>
- <p>Как перенести музыку с компьютера, подключить сетевой диск и сохранить копию медиатеки.</p></div>
- <a class="action" href="support/">Открыть инструкции<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section></main>
-<script src="./assets/tour.js" defer></script>
-<footer class="foot wrap"><a class="brand" href="./" aria-label="Groovka"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6.3" viewBox="0 0 90 90"><g transform="rotate(-35 45 45)"><ellipse cx="45" cy="29" rx="36" ry="16"/><ellipse cx="45" cy="45" rx="36" ry="16"/><ellipse cx="45" cy="61" rx="36" ry="16"/></g></svg>Groovka</a><div class="footnav"><a href="./support/">Поддержка</a>
-    <a href="./privacy/">Конфиденциальность</a><a href="./terms/">Условия использования</a>
-    <a href="mailto:simplifemeapp@gmail.com">simplifemeapp@gmail.com</a></div></footer>
+<body class="home">
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="Groovka"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#brand"/></svg>Groovka</a>
+    <nav aria-label="Навигация">
+      <a class="jump" href="#tour">Возможности</a>
+      <a class="jump" href="#sound">Эквалайзер</a>
+      <a href="support/">Поддержка</a>
+      <a class="lang" href="en/" lang="en" aria-label="English"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#globe"/></svg>EN</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title">Своя музыка.<br>Своя волна.</h1>
+        <p>Плеер для iPhone, который собирает миксы из ваших треков. Слушайте без интернета, рекламы и подписки.</p>
+        <a href="#tour" class="action">Посмотреть плеер<svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#down"/></svg></a>
+        <div class="availability"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#phone"/></svg>Скоро в App Store<span></span>iOS 26+</div>
+      </div>
+      <div class="collection" role="group" aria-label="Обложки пластинок" data-cover="0">
+        <div class="stage">
+          <div class="starlight" aria-hidden="true"></div>
+          <div class="sky" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <button type="button" class="record" aria-label="Следующая обложка" disabled>
+            <span class="vinyl">
+              <span class="sticker"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#brand"/></svg><b>A</b></span>
+            </span>
+            <span class="sleeve">
+              <img width="600" height="600" src="./assets/sunset.svg" alt="" fetchpriority="high">
+              <img width="600" height="600" src="./assets/tide.svg" alt="">
+              <img width="600" height="600" src="./assets/valley.svg" alt="">
+              <svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#brand"/></svg>
+              <span class="press" aria-hidden="true">G / 0<span>1</span></span>
+            </span>
+          </button>
+        </div>
+        <div class="arrows change-cover" hidden>
+          <button type="button" class="prev" aria-label="Предыдущая обложка"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#left"/></svg></button>
+          <div class="dots">
+            <button type="button" aria-label="Показать обложку «Закат в горах»" aria-pressed="true"></button>
+            <button type="button" aria-label="Показать обложку «Лунный прилив»" aria-pressed="false"></button>
+            <button type="button" aria-label="Показать обложку «Зелёная долина»" aria-pressed="false"></button>
+          </div>
+          <button type="button" class="next" aria-label="Следующая обложка"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#right"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <ul class="formats wrap" aria-label="Основные форматы"><li>FLAC</li><li>ALAC</li><li>MP3</li><li>AAC</li><li>WAV</li><li>AIFF</li></ul>
+    <section id="tour" class="tour wrap" aria-labelledby="features">
+      <h2 id="features">Внутри Groovka</h2>
+      <div class="screen-stage">
+        <figure class="phone">
+          <img id="screen" loading="lazy" decoding="async" width="828" height="1800" src="./assets/Player.webp" alt="Плеер с кнопкой закладки рядом с сердцем">
+        </figure>
+        <div class="arrows change-feature" hidden>
+          <button type="button" class="prev" aria-label="Предыдущая функция"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#left"/></svg></button>
+
+          <button type="button" class="next" aria-label="Следующая функция"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#right"/></svg></button>
+        </div>
+      </div>
+      <div class="features">
+          <div class="feature" data-shot="./assets/Player.webp" data-alt="Плеер с кнопкой закладки рядом с сердцем">
+            <h3><button type="button" aria-controls="feature-0" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#bookmark"/></svg>Любимые моменты<span aria-hidden="true"></span></button></h3>
+            <p id="feature-0">Сохраните начало соло или припева одним касанием. Дайте закладке имя и вернитесь к этому месту из «Плейлистов».</p>
+          </div>
+          <div class="feature" data-shot="./assets/Overview.webp" data-alt="Обзор медиатеки со «Своей волной» и тремя подборками">
+            <h3><button type="button" aria-controls="feature-1" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#wave"/></svg>Своя волна<span aria-hidden="true"></span></button></h3>
+            <p id="feature-1">Запустите волну по треку или жанру. Настройте энергию и баланс между знакомым и новым. Groovka подбирает музыку прямо на iPhone.</p>
+          </div>
+          <div class="feature" data-shot="./assets/Albums.webp" data-alt="Сетка обложек в разделе альбомов">
+            <h3><button type="button" aria-controls="feature-2" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#library"/></svg>Альбомы и папки<span aria-hidden="true"></span></button></h3>
+            <p id="feature-2">Листайте обложки или идите по знакомому пути в папках. Всю партию треков можно собрать в плейлист сразу после импорта.</p>
+          </div>
+          <div class="feature" data-shot="./assets/Lyrics.webp" data-alt="Текст песни с подсвеченной текущей строкой">
+            <h3><button type="button" aria-controls="feature-3" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#lyrics"/></svg>Текст в такт<span aria-hidden="true"></span></button></h3>
+            <p id="feature-3">Добавьте файл LRC с тем же именем, что и у песни. Текущая строка подсветится сама. Коснитесь любой строки, чтобы вернуться к ней.</p>
+          </div>
+          <div class="feature" data-shot="./assets/Statistics.webp" data-alt="Время прослушивания, количество песен и график за неделю">
+            <h3><button type="button" aria-controls="feature-4" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#stats"/></svg>Статистика<span aria-hidden="true"></span></button></h3>
+            <p id="feature-4">Какой альбом звучал чаще всего за месяц? Загляните в личный топ или выберите день в календаре и снова включите музыку того дня.</p>
+          </div>
+      </div>
+    </section>
+    <section id="sound" class="sound" aria-labelledby="tone">
+      <div class="sound-grid wrap">
+        <div>
+          <h2 id="tone">Звук на ваш вкус</h2>
+          <p>Выберите пресет или настройте десять полос эквалайзера вручную. В Groovka свои настройки можно сохранить и менять прямо во время прослушивания.</p>
+          <div class="presets" role="group" aria-label="Эквалайзер" hidden>
+            <button type="button" aria-pressed="true">Больше баса</button>
+            <button type="button" aria-pressed="false">Вокал</button>
+            <button type="button" aria-pressed="false">Мягкие высокие</button>
+            <button type="button" aria-pressed="false">Ровно</button>
+          </div>
+        </div>
+        <div class="console" hidden>
+          <div class="eq-panel" role="group" aria-label="Настройки эквалайзера" data-unit="Гц" data-db="дБ" data-custom="Свои настройки">
+            <div class="readout"><span><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#wave"/></svg>Эквалайзер</span><output aria-live="polite">Больше баса</output></div>
+            <div class="bank"></div>
+          </div>
+          <p>Подвигайте ползунки. Демо работает без звука.</p>
+        </div>
+      </div>
+    </section>
+    <section class="offline wrap" aria-labelledby="offline">
+      <div class="shelf" aria-hidden="true"><img width="600" height="600" src="./assets/sunset.svg" alt="">
+              <img width="600" height="600" src="./assets/tide.svg" alt="">
+              <img width="600" height="600" src="./assets/valley.svg" alt=""></div>
+      <div>
+        <h2 id="offline">В дорогу без сети</h2>
+        <p>Перенесите музыку из браузера по Wi‑Fi или подключите домашний NAS. Закрепите любимые альбомы на iPhone, а «Умный офлайн» подберёт остальные треки с учётом очереди, истории и лимита памяти.</p>
+        <a href="support/#wifi"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#wifi"/></svg>Передать файлы по Wi‑Fi<svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#open"/></svg></a>
+        <a href="support/#nas"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#drive"/></svg>Подключить NAS и настроить офлайн<svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#open"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <a class="brand" href="./" aria-label="Groovka"><svg class="icon" aria-hidden="true"><use href="./assets/symbols.svg#brand"/></svg>Groovka</a>
+    <div class="footnav">
+      <a href="support/">Поддержка</a>
+      <a href="privacy/">Конфиденциальность</a>
+      <a href="terms/">Условия использования</a>
+      <a href="mailto:simplifemeapp@gmail.com">simplifemeapp@gmail.com</a>
+    </div>
+  </footer>
 </body>
 </html>
